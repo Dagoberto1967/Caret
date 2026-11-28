@@ -1,8 +1,8 @@
 ---
 title: "Construcción de modelos de regresión con caret"
-subtitle: "Entrenamiento, evaluación, selección del mejor modelo y validación cruzada"
+subtitle: "Evaluación, selección del mejor modelo y validación cruzada"
 author: 
-  - name: Dagoberto Salgado Horta
+  - name: Dagoberto Salgado Horta (Docente)
     affiliation: "Escuela Superior de Administración Pública"
     affiliation-url: "https://www.esap.edu.co/"
 date: today
